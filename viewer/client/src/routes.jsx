@@ -1,8 +1,8 @@
 import BuildingBrowser from './features/buildings/BuildingBrowser';
 import RoomBrowser from './features/rooms/RoomBrowser';
 import BuildingRooms from './features/assignments/BuildingRooms';
-//import RoomsPage from './features/rooms/RoomsPage';
 import MyBookings from './features/bookings/MyBookings';
+import BookRoom from './features/bookings/BookRoom';
 import SignInPage from './features/auth/SignInPage';
 import RequireAuth from './features/auth/RequireAuth';
 
@@ -22,10 +22,15 @@ export const pages = [
       </RequireAuth>
     ),
   },
+  {
+    path: '/book/:roomId',
+    label: 'Book room',
+    hideInNav: true, // reached from the Book room button, not the nav bar
+    element: (
+      <RequireAuth>
+        <BookRoom />
+      </RequireAuth>
+    ),
+  },
   { path: '/sign-in', label: 'Sign in', element: <SignInPage />, hideInNav: true },
 ];
-
-// Inside client/src/routes.jsx
- // Match your naming convention inside features/rooms
-
-// Add to your route array or <Routes> block:

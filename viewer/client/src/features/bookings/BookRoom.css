@@ -1,0 +1,11 @@
+.bkr { max-width: 520px; margin: 40px auto; padding: 0 20px; font-family: system-ui, sans-serif; color: #1f2430; }
+.bkr-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 20px; display: grid; gap: 12px; }
+.bkr-card h2 { margin: 0; font-size: 20px; }
+.bkr-card p { margin: 0; color: #555; font-size: 14px; }
+.bkr label { display: grid; gap: 4px; font-weight: 600; font-size: 14px; }
+.bkr input { font: inherit; padding: 8px; border: 1px solid #bbb; border-radius: 6px; }
+.bkr-error { color: #b3261e; }
+.bkr-buttons { display: flex; justify-content: flex-end; gap: 10px; }
+.bkr-buttons button { font: inherit; padding: 8px 14px; border-radius: 6px; border: 1px solid #ccc; background: #fff; cursor: pointer; }
+.bkr-buttons .bkr-primary { background: #003594; border-color: #003594; color: #fff; }
+.bkr-buttons button:disabled { opacity: 0.6; cursor: default; }

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { CongestionBadge, StatusBadge } from '../../components/Badges';
-
+import BookRoomButton from '../bookings/BookRoomButton';
 // `children` renders at the bottom of the card, the slot for later features
 // (reserve button, favorite, ...).
 export default function RoomCard({ room: r, children }) {
@@ -31,6 +31,7 @@ export default function RoomCard({ room: r, children }) {
         <dt>Source</dt>
         <dd className="rb-muted">{r.dataSource || '—'}</dd>
       </dl>
+      <BookRoomButton room={r} />
       {children}
     </li>
   );

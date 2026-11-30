@@ -30,3 +30,11 @@
 .rb-card dt { color: #777; }
 .rb-card dd { margin: 0; }
 .rb-muted { color: #888; font-size: 13px; }
+.rb-card .book-btn {
+  margin-top: 12px; width: 100%;
+  font: inherit; padding: 8px 12px; cursor: pointer;
+  background: #003594; color: #fff; border: 1px solid #003594; border-radius: 6px;
+}
+.rb-card .book-btn:hover:not(:disabled) { background: #002a75; }
+.rb-card .book-btn:disabled { background: #e8eaf0; border-color: #d4d7e0; color: #777; cursor: not-allowed; }
+.rb-card .book-btn:focus-visible { outline: 3px solid #8fb0ff; outline-offset: 2px; }

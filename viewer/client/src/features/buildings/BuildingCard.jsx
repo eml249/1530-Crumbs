@@ -1,3 +1,5 @@
+import { CongestionBadge } from "../../components/Badges"
+
 function formatDate(value) {
   if (!value) return '—';
   const d = new Date(value);
@@ -19,6 +21,10 @@ export default function BuildingCard({ building: b, children }) {
       <dl>
         <dt>Address</dt>
         <dd>{b.address || '—'}</dd>
+        <dt>Congestion</dt>
+        <dd>
+          <CongestionBadge index={b.congestionIndex} />
+        </dd>
         <dt>Added</dt>
         <dd>{formatDate(b.createdAt)}</dd>
         <dt>ID</dt>

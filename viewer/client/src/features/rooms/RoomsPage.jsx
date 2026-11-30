@@ -78,7 +78,6 @@ export default function RoomsPage() {
               <th style={{ padding: '0.75rem' }}>Room #</th>
               <th style={{ padding: '0.75rem' }}>Capacity</th>
               <th style={{ padding: '0.75rem' }}>Status</th>
-              <th style={{ padding: '0.75rem' }}>Congestion Index</th>
             </tr>
           </thead>
           <tbody>

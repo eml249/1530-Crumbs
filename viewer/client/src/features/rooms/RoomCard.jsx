@@ -24,10 +24,6 @@ export default function RoomCard({ room: r, children }) {
         <dd>{r.roomNum ?? '—'}</dd>
         <dt>Capacity</dt>
         <dd>{r.capacity ?? '—'}</dd>
-        <dt>Congestion</dt>
-        <dd>
-          <CongestionBadge index={r.congestionIndex} />
-        </dd>
         <dt>Source</dt>
         <dd className="rb-muted">{r.dataSource || '—'}</dd>
       </dl>

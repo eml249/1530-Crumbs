@@ -11,7 +11,6 @@ import './RoomBrowser.css';
 const SORTS = {
   building: { label: 'Building, then room #', compare: (a, b) => (a.inBuilding || '').localeCompare(b.inBuilding || '') || (a.roomNum ?? 0) - (b.roomNum ?? 0) || (a.roomName || '').localeCompare(b.roomName || '') },
   capacity: { label: 'Capacity (largest first)', compare: (a, b) => (b.capacity ?? 0) - (a.capacity ?? 0) },
-  congestion: { label: 'Congestion (lowest first)', compare: (a, b) => (a.congestionIndex ?? 99) - (b.congestionIndex ?? 99) },
   name: { label: 'Room name', compare: (a, b) => (a.roomName || '').localeCompare(b.roomName || '', undefined, { numeric: true }) },
 };
 

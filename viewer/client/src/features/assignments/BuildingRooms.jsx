@@ -4,7 +4,7 @@ import useApiGet from '../../hooks/useApiGet';
 import { applyFilters } from '../../lib/filtering';
 import FilterBar from '../../components/FilterBar';
 import StatusMessage from '../../components/StatusMessage';
-import { CongestionBadge, StatusBadge } from '../../components/Badges';
+import { StatusBadge } from '../../components/Badges';
 import { buildingFilters } from '../buildings/filters';
 import './BuildingRooms.css';
 
@@ -18,7 +18,6 @@ function RoomTable({ rooms }) {
             <th>Room #</th>
             <th>Capacity</th>
             <th>Status</th>
-            <th>Congestion</th>
             <th>Source</th>
           </tr>
         </thead>
@@ -30,9 +29,6 @@ function RoomTable({ rooms }) {
               <td>{r.capacity ?? '—'}</td>
               <td>
                 <StatusBadge available={r.available} />
-              </td>
-              <td>
-                <CongestionBadge index={r.congestionIndex} />
               </td>
               <td className="br-muted">{r.dataSource || '—'}</td>
             </tr>

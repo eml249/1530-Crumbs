@@ -1,5 +1,5 @@
 # Seat Saver 
-A repository for our 1530 Project, Seat Saver. Seat saver is meant to help Pitt students find ppen study spaces around campus, whether that be an open space or private room. 
+A repository for our 1530 Project, Seat Saver. Seat saver is meant to help Pitt students find open study spaces around campus, whether that be an open space or private room. 
 
 Team Members:
 - Erik Lehmann (eml249@pitt.edu)

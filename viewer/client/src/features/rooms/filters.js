@@ -1,16 +1,9 @@
-import { congestionLabel } from '../../lib/congestion';
-
 // Chip filters available on the Rooms page. Each entry becomes a row of chips.
 export const roomFilters = [
   {
     key: 'available',
     label: 'Status',
     getValue: (r) => (r.available === false ? 'Unavailable' : 'Available'),
-  },
-  {
-    key: 'congestionIndex',
-    label: 'Congestion',
-    getValue: (r) => congestionLabel(r.congestionIndex),
   },
   {
     key: 'dataSource',
@@ -30,5 +23,4 @@ export const buildingFilter = {
 // Chips that should always appear, even when nothing currently matches them.
 export const fixedChipOptions = {
   available: ['Available', 'Unavailable'],
-  congestionIndex: ['Low', 'Moderate', 'High'],
 };

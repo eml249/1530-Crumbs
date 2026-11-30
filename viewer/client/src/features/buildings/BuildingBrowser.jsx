@@ -4,7 +4,7 @@ import { applyFilters } from '../../lib/filtering';
 import FilterBar from '../../components/FilterBar';
 import StatusMessage from '../../components/StatusMessage';
 import BuildingCard from './BuildingCard';
-import { buildingFilters } from './filters';
+import { buildingFilters, fixedChipOptions } from './filters';
 import './BuildingBrowser.css';
 
 // READ-ONLY page: lists buildings and filters them. Only issues GET requests.
@@ -36,7 +36,7 @@ export default function BuildingBrowser() {
         items={buildings}
         selected={selected}
         onChange={setSelected}
-        serverOptions={serverOptions ?? {}}
+        serverOptions={{ ...fixedChipOptions, ...(serverOptions ?? {}) }}
       />
 
       <StatusMessage

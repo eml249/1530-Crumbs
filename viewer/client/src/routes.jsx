@@ -1,7 +1,6 @@
 import BuildingBrowser from './features/buildings/BuildingBrowser';
 import RoomBrowser from './features/rooms/RoomBrowser';
 import BuildingRooms from './features/assignments/BuildingRooms';
-import DatabaseViewer from './features/database/DatabaseViewer';
 //import RoomsPage from './features/rooms/RoomsPage';
 import MyBookings from './features/bookings/MyBookings';
 import SignInPage from './features/auth/SignInPage';
@@ -14,7 +13,6 @@ export const pages = [
   { path: '/', label: 'Buildings', element: <BuildingBrowser /> },
   { path: '/rooms', label: 'Rooms', element: <RoomBrowser /> },
   { path: '/by-building', label: 'Rooms by Building', element: <BuildingRooms /> },
-  { path: '/database', label: 'Database', element: <DatabaseViewer /> },
   {
     path: '/bookings',
     label: 'My Bookings',

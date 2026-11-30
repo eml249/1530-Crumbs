@@ -60,7 +60,6 @@ viewer/
     features/buildings/     Buildings page: cards + type filter
     features/rooms/         Rooms page: all rooms, filter by building/status/congestion/source
     features/assignments/   Rooms by Building page: each building with the rooms assigned to it
-    features/database/      Database page: sortable table / raw JSON, for buildings OR rooms
     features/auth/          sign-in page, AuthProvider/useAuth, RequireAuth, nav sign-in status
     features/bookings/      My Bookings page: the signed-in student's bookings, by day
     components/             FilterBar, FilterChips, StatusMessage, Badges, NavBar
@@ -77,7 +76,6 @@ viewer/
 | Buildings | `/` | Building cards, filtered by type |
 | Rooms | `/rooms` | Every room on its own. Filter by building (dropdown), status, congestion and data source; search; sort. `?building=Hillman%20Library` pre-selects a building |
 | Rooms by Building | `/by-building` | Every building as an expandable section listing the rooms assigned to it (count, available, total seats). Rooms whose `inBuilding` matches no building are listed at the bottom so typos are visible. `?building=` shows just one building |
-| Database | `/database` | Raw table / JSON for the `buildings` **or** `rooms` collection (switch at the top) |
 | My Bookings | `/bookings` | **Sign-in only.** The signed-in student's bookings, grouped by day: time, duration, room name and number, building (links to Rooms by Building), address, seats. Upcoming first (in-progress ones highlighted), past bookings folded away below |
 | Sign in | `/sign-in` | Mock Pitt sign-in (not in the nav; signed-out visits to My Bookings land here and return afterwards) |
 

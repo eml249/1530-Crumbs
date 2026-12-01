@@ -50,11 +50,19 @@ cp server/.env.example server/.env
 ```
 The copied file should contain the following:
 ```dotenv
-# create a new file called ".env" with the password xEWD4vRoNpuatDUe filled in in place of the <password> and the comments removed
-READ_MONGODB_URI="mongodb+srv://readUser:<password>@crumbs1530.9q4u14v.mongodb.net/test?retryWrites=true&w=majority"
+READ_MONGODB_URI="mongodb+srv://readUser:xEWD4vRoNpuatDUe@crumbs1530.9q4u14v.mongodb.net/test?retryWrites=true&w=majority"
+
+# Used only by the booking routes to create and cancel bookings.
+# Same cluster and database as above, but a different user that has readWrite on "test".
+WRITE_MONGODB_URI="mongodb+srv://writeUser:T0eVUBgW1VftGkId@crumbs1530.9q4u14v.mongodb.net/test?retryWrites=true&w=majority"
+
 PORT=5001
+
+# Signs the sign-in cookie. Any long random string works. If it is left empty, a random one is
+# made at start-up, which signs everyone out whenever the server restarts.
+SESSION_SECRET=
 ```
-The `<password>` segment should be filled in with the given password provided by the group. (The currently provided password is for a dummy account that will be removed later)
+
 ### 3. Install Dependencies 
 While still inside `viewer/`, run: 
 ```bash 

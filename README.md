@@ -78,20 +78,38 @@ This starts both the viewer backend and frontend simultaneously, and usually run
 ### 5. Confirm It's Running 
 Open **http://localhost:5174** and ensure you see the Buildings page. You may browse the buildings and rooms and filter them. 
 
-## Current Features:
-### In viewer:
- - View Buildings
-   - Allows you to view study spaces on the Pitt campus and filter them by classification (e.g. Dorm Hall, Academic Building). To view these study spaces/buildings, click on the "Buildings" tab on the top of the screen and scroll down to see the list of spaces as well as filter buttons to sort out preferences.
- - View Available Rooms
-   - In the previously mentioned buildings, View Available Rooms means you can sort rooms by capacity and congestion (Currently a mix of placeholder and non placeholder sources, noted in each entry). To view available rooms, click on the rooms tab at the top of the screen. Use the filter buttons to view the desired room types you want to see. You can also view rooms by building if you click on the "Rooms by Building" tab at the top of the screen. You can use the filter buttons to view desired buildings and see the room information associated with the building.
- - View Booking Details
-   - View Booking Details allows you to look at the booking you’ve made with an account and other information pertaining to the space you booked. To view booking details, you can click on the “My Booking” tab on the top of the screen. You will be met with a sign in screen with example accounts to use for the purpose of the demo. Clicking “fill in” by one of the accounts then clicking “sign in” will take you to the bookings. Each booking is listed with the hours it's booked, the length of time it's booked for, the room number, location, and capacity. There is a sign out button in the top right corner to exit the account. 
- - Cancel Booking Button
-   - The Cancel Booking Button is a part of the a Cancel Booking feature still being worked on. It is the button attached to each booking panels in an account that gives the option to cancel. To cancel a booking, you can click the cancel booking button in the top right corner of the booking panels after signing in with your account. After clicking that button, you will get a confirmation screen to confirm you want to cancel the booking. Currently for the demo, the booking does not actually cancel and still stays in your account regardless.
- - Filter Preferences
-   - Filter Preferences is a feature that allows you to view rooms and buildings based on different criteria. To filter preferences, you can look at the main screen after the website loads. Under the title listed “Campus Building Directory” you can click on five tabs to filter out and view certain buildings. Click on a building filter to view the buildings you want.
-- Book Room Button
-   - The Book Room Button is attached to the bottom of each room panel in the room tab of the application. Once clicking on the button, a confirmation screen shows up for booking the room. If the user is not signed in, it will direct them to log in once clicking the button, then take them to the confirmation screen. Currently for the demo, the user cannot actually book a room and save it to their account.
+## Current Features
+
+### View Buildings
+Students can browse buildings across Pitt's campus and filter them by classification and congestion level by accessing the "Buildings" tab. Filtering is available, too. 
+
+### View Study Rooms
+Students can browse study rooms, search by room name or number, and filter by building, availability, congestion, and data source. Rooms can also be sorted by capacity, name, building, or congestion level.
+
+### Find Less Congested Study Spaces 
+Students can view congestion levels for buildings and study rooms. Congestion is categorized as Low, Moderate, High, or Unknown. 
+
+Congestion values currently use mock data for demonstration purposes and do not reflect real-time occupancy.
+
+### View Rooms by Building
+Students can view study rooms grouped by their respective buildings. Room information includes room number, capacity, availability, and data source.
+
+### Account Sign-In
+Students can sign in using one of the provided demonstration accounts to access booking functionality. (Authentication through Pitt's single sign-on system has not yet been implemented.)
+
+### View Booking Details 
+Signed-in students can view their upcoming and past bookings under the My Bookings tab. Each booking displays information about the reserved room, location, and reservation time. By using a demo account, this may be accomplished. 
+
+### Book a Room
+Students can select a room from the Rooms page and proceed to the booking screen. Students must be signed in to make a reservation.
+
+### Cancel a Booking 
+Students can cancel an upcoming booking through the My Bookings page. A confirmation prompt is displayed before the booking is canceled.
+
+### Current Limitations
+- Congestion information is simulated rather than retrieved from a live occupancy service.
+- Authentication currently uses demonstration accounts rather than Pitt credentials.
+- Some building and room information is placeholder data.
 
 ## Acknowledgements 
 Generative AI was used as a code assistant while developing our systems.

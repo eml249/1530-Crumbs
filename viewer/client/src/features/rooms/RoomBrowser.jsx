@@ -5,10 +5,12 @@ import { ALL, applyFilters } from '../../lib/filtering';
 import FilterBar from '../../components/FilterBar';
 import StatusMessage from '../../components/StatusMessage';
 import RoomCard from './RoomCard';
+import { congestionRank } from '../../lib/congestion';
 import { buildingFilter, fixedChipOptions, roomFilters } from './filters';
 import './RoomBrowser.css';
 
 const SORTS = {
+  congestion: { label: 'Congestion (lowest first)', compare: (a, b) => congestionRank(a.congestionIndex) - congestionRank(b.congestionIndex) },
   building: { label: 'Building, then room #', compare: (a, b) => (a.inBuilding || '').localeCompare(b.inBuilding || '') || (a.roomNum ?? 0) - (b.roomNum ?? 0) || (a.roomName || '').localeCompare(b.roomName || '') },
   capacity: { label: 'Capacity (largest first)', compare: (a, b) => (b.capacity ?? 0) - (a.capacity ?? 0) },
   name: { label: 'Room name', compare: (a, b) => (a.roomName || '').localeCompare(b.roomName || '', undefined, { numeric: true }) },
@@ -59,6 +61,8 @@ export default function RoomBrowser() {
           {building !== ALL && <> in <strong>{building}</strong></>}
         </p>
       </header>
+
+      <p className="rb-sub">Congestion levels are mock data for demonstration, not live occupancy measurements.</p>
 
       <div className="rb-controls">
         <label>

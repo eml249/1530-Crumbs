@@ -4,7 +4,7 @@ import useApiGet from '../../hooks/useApiGet';
 import { applyFilters } from '../../lib/filtering';
 import FilterBar from '../../components/FilterBar';
 import StatusMessage from '../../components/StatusMessage';
-import { StatusBadge } from '../../components/Badges';
+import { CongestionBadge, StatusBadge } from '../../components/Badges';
 import { buildingFilters } from '../buildings/filters';
 import './BuildingRooms.css';
 
@@ -18,6 +18,7 @@ function RoomTable({ rooms }) {
             <th>Room #</th>
             <th>Capacity</th>
             <th>Status</th>
+            <th>Congestion</th>
             <th>Source</th>
           </tr>
         </thead>
@@ -30,6 +31,7 @@ function RoomTable({ rooms }) {
               <td>
                 <StatusBadge available={r.available} />
               </td>
+              <td><CongestionBadge index={r.congestionIndex} /></td>
               <td className="br-muted">{r.dataSource || '—'}</td>
             </tr>
           ))}
@@ -126,6 +128,8 @@ export default function BuildingRooms() {
       )}
 
       <FilterBar definitions={buildingFilters} items={buildings} selected={selected} onChange={setSelected} serverOptions={serverOptions ?? {}} />
+
+      <p className="br-sub">Congestion levels are mock data for demonstration, not live occupancy measurements.</p>
 
       <div className="br-controls">
         <input type="search" placeholder="Search buildings or rooms" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Search buildings or rooms" />

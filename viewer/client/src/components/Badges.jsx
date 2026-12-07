@@ -9,5 +9,6 @@ export function StatusBadge({ available }) {
 }
 
 export function CongestionBadge({ index }) {
-  return <span className={`badge badge-cong-${index ?? 'unknown'}`}>{congestionLabel(index)}</span>;
+  const label = congestionLabel(index);
+  return <span className={`badge badge-cong-${label === 'Unknown' ? 'unknown' : index}`}>{label}</span>;
 }
